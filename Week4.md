@@ -1,4 +1,4 @@
-## Enhancements based on professor feedback
+## Enhancements based on professor's feedback
 
  Taking on account the feedback, I focused more on the enhancement of the **functional** **requirements** and **user**  **scenarios** where I added also the functionalities of new stakeholder of our project that is **Admin**.
 
