@@ -5,12 +5,12 @@
 
 ## Services
 
-### * Accounting operations of a gas station
-### * Employee daily work facilities
-### * Manager work management facilities
+ * Accounting operations of a gas station
+* Employee daily work facilities
+ * Manager work management facilities
 
 ***
 ## Platform
-### * Desktop application
-### * JavaFx supporting language
+ * Desktop application
+* JavaFx supporting language
 ***
