@@ -8,4 +8,3 @@ I was in charge of the following analyses:
 
 ***
 
-Taking on account the feedback of the professor, I focused more on the enhancement of the **functional** **requirements** and **user**  **scenarios** . 
