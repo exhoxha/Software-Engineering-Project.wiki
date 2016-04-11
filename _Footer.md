@@ -1,1 +1,1 @@
-###  © More Than Less 2016
+ © More Than Less 2016
